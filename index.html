@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DazAI – Your Workplace Mental Health Companion</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="DazAI.jpg">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">DazAI</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#why">Why DazAI</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#chat">Chat</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>DazAI</h1>
+            <p>Your confidential workplace mental health companion, powered by AI.</p>
+            <a href="#chat" class="cta-btn">Start Chatting</a>
+        </div>
+    </section>
+
+    <!-- Why DazAI -->
+    <section id="why" class="section">
+        <h2>Why Choose DazAI?</h2>
+        <p>DazAI provides emotional support, stress management, and mental wellness guidance through a secure and anonymous AI chatbot.</p>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section">
+        <h2>Core Features</h2>
+
+        <div class="features-grid">
+            <div class="feature-card">24/7 Support</div>
+            <div class="feature-card">Emotion Analysis</div>
+            <div class="feature-card">Anonymous & Secure</div>
+            <div class="feature-card">Wellness Recommendations</div>
+        </div>
+    </section>
+
+    <!-- Chat Section -->
+    <section id="chat" class="chat-section">
+        <h2>Chat With DazAI</h2>
+        <p>The chat widget will appear on the bottom-right corner.</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 DazAI – All Rights Reserved.</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="main.js"></script>
+
+    <!-- Yellow.ai Chatbot Code -->
+    <script type="text/javascript">
+      window.ymConfig = {"bot":"x1759461153414","host":"https://r0.cloud.yellow.ai"};
+    (function() {
+        var w = window,
+            ic = w.YellowMessenger;
+        if ("function" === typeof ic) ic("reattach_activator"), ic("update", ymConfig);
+        else {
+            var d = document,
+                i = function() {
+                    i.c(arguments)
+                };
+            function l() {
+                var e = d.createElement("script");
+                e.type = "text/javascript", e.async = !0, e.src = "https://cdn.yellowmessenger.com/plugin/widget-v2/latest/dist/main.min.js";
+                var t = d.getElementsByTagName("script")[0];
+                t.parentNode.insertBefore(e, t)
+            }
+            i.q = [], i.c = function(e) {
+                i.q.push(e)
+            }, w.YellowMessenger = i, w.attachEvent ? w.attachEvent("onload", l) : w.addEventListener("load", l, !1)}
+    })();
+    </script>
+
+</body>
+</html>
+
